@@ -1,6 +1,6 @@
 # GitFlow - Version Control for Network Flows
 
-GitFlow is a revolutionary version control system designed specifically for network flow states and packet payloads. Just as Git tracks changes in source code, GitFlow tracks changes in network traffic, enabling engineers to version, diff, and audit network flows over time.
+GitFlow is a version control system designed specifically for network flow states and packet payloads. Just as Git tracks changes in source code, GitFlow tracks changes in network traffic, enabling engineers to version, diff, and audit network flows over time.
 
 ## Features
 
